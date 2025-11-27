@@ -1,0 +1,17 @@
+/* 确保页面内容占据至少视窗高度，并正确显示footer */
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+#app {
+  flex: 1 0 auto;
+}
+
+.footer {
+  flex-shrink: 0;
+}
